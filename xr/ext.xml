@@ -1,4 +1,6 @@
 <?xml version="1.0"?>
+<!DOCTYPE r [<!ENTITY zqext SYSTEM "http://zqxr-probe.invalid/x">]>
 <r>
   <a>1</a>
+  <c>&zqext;</c>
 </r>
