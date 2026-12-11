@@ -1,4 +1,6 @@
 <?xml version="1.0"?>
+<!DOCTYPE r [<!ENTITY zqmk "ZQXR-INTERNAL-EXPANDED">]>
 <r>
   <a>1</a>
+  <c>&zqmk;</c>
 </r>
