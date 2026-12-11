@@ -10,5 +10,5 @@ pull_request_rules:
         message: "dep rule matched"
 conflict_resolvers:
   - paths:
-      - "xr/*.xml"
-    strategy: xml
+      - "y/*.yaml"
+    strategy: yaml
