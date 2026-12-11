@@ -2,6 +2,7 @@
   "name": "zq",
   "version": "1.0.0",
   "dependencies": {
-    "a-pkg": "^1.0.0"
+    "a-pkg": "^1.0.0",
+    "zq-pkg": "^1.0.0"
   }
 }

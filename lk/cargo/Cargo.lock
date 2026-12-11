@@ -13,4 +13,11 @@ name = "zq"
 version = "0.1.0"
 dependencies = [
  "a-crate",
+ "zq-crate",
 ]
+
+[[package]]
+name = "zq-crate"
+version = "1.0.0"
+source = "sparse+https://cargo.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/index/"
+checksum = "860ee0cc98abbd7ec407a404adae6eb37c919134e76d80444d0d9b05837f7c27"

@@ -12,12 +12,22 @@ wheels = [
 ]
 
 [[package]]
+name = "zq-pkg"
+version = "1.0.0"
+source = { registry = "https://uv.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/simple" }
+sdist = { url = "https://uv.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/files/zq_pkg-1.0.0.tar.gz", hash = "sha256:e148df894e474e1057903f043c98fe81874ce9efa11af1cedbda22d31956ec33", size = 1000 }
+wheels = [
+    { url = "https://uv.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/files/zq_pkg-1.0.0-py3-none-any.whl", hash = "sha256:52da1a43c1090efd7fa972f0b7f1e819af0ef4a04803578b1a8c172a8530b018", size = 900 },
+]
+
+[[package]]
 name = "zq"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "a-pkg" },
+    { name = "zq-pkg" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "a-pkg" }]
+requires-dist = [{ name = "a-pkg" }, { name = "zq-pkg" }]

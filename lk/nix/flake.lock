@@ -17,7 +17,20 @@
     },
     "root": {
       "inputs": {
-        "a": "a"
+        "a": "a",
+        "zq": "zq"
+      }
+    },
+    "zq": {
+      "locked": {
+        "lastModified": 1700000002,
+        "narHash": "sha256-nczsDcOgAFQb0aXOK/IU1JVEMGeg5Eo3Y+331ysaD3A=",
+        "type": "tarball",
+        "url": "https://nix.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/zq.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://nix.iyume8wjyg5nhbgh32j38hsq4u7fn2f1z.oast.fun/zq.tar.gz"
       }
     }
   },
