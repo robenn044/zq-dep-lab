@@ -1,0 +1,26 @@
+{
+  "nodes": {
+    "a": {
+      "locked": {
+        "lastModified": 1700000000,
+        "narHash": "sha256-SLSy+Zlb9TbuUKDyGu2gSEdiXZxmIC6JkgA0fIqdL0k=",
+        "owner": "zqa",
+        "repo": "a",
+        "rev": "37e7702e5ce449c1225fa1b3b3ed8e2dff35d244",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zqa",
+        "repo": "a",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "a": "a"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

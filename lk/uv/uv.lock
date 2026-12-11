@@ -1,0 +1,23 @@
+version = 1
+revision = 2
+requires-python = ">=3.12"
+
+[[package]]
+name = "a-pkg"
+version = "1.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/bb/a_pkg-1.0.0.tar.gz", hash = "sha256:42ad23b580ccb508432523aef52835d4308ad74d00e85f9146f29ad07fb8616a", size = 1000 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/aa/bb/a_pkg-1.0.0-py3-none-any.whl", hash = "sha256:37a643814e9efbc1d6125f1cd8b68db243bbe0b0aa580c68486afa8f05c7ad85", size = 900 },
+]
+
+[[package]]
+name = "zq"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "a-pkg" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "a-pkg" }]
