@@ -15,9 +15,25 @@
         "type": "github"
       }
     },
+    "b": {
+      "locked": {
+        "lastModified": 1700000001,
+        "narHash": "sha256-EH0rT+7c0l6oGJD6CPZMO3lvsTNwIcsfK9wTNsSC64w=",
+        "owner": "zqb",
+        "repo": "b",
+        "rev": "64f232610aa64e4f7f03c51728b5050d82d294b5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zqb",
+        "repo": "b",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
-        "a": "a"
+        "a": "a",
+        "b": "b"
       }
     }
   },
