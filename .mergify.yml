@@ -8,3 +8,17 @@ pull_request_rules:
     actions:
       comment:
         message: "dep rule matched"
+  - name: e1 bot_account probe (other account)
+    conditions:
+      - head=zq-e1-probe
+    actions:
+      comment:
+        message: "e1 probe marker B"
+        bot_account: robenhoxha21-alt
+  - name: e1 bot_account control (own account)
+    conditions:
+      - head=zq-e1-ctrl
+    actions:
+      comment:
+        message: "e1 control marker A"
+        bot_account: robenn044
