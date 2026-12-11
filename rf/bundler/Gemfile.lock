@@ -1,0 +1,13 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    a-gem (1.0.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  a-gem
+
+BUNDLED WITH
+   2.5.0

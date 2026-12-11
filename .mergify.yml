@@ -8,3 +8,24 @@ pull_request_rules:
     actions:
       comment:
         message: "dep rule matched"
+conflict_resolvers:
+  - paths: ["rf/pip/requirements.txt"]
+    strategy: pip
+  - paths: ["rf/deno/deno.lock"]
+    strategy: deno
+  - paths: ["rf/css/site.css"]
+    strategy: css
+  - paths: ["rf/json/config.json", "rf/yarn/package.json"]
+    strategy: json
+  - paths: ["rf/docker/Dockerfile"]
+    strategy: dockerfile
+  - paths: ["rf/hcl/main.tf"]
+    strategy: hcl
+  - paths: ["rf/yarn/yarn.lock"]
+    strategy: yarn
+  - paths: ["rf/composer/composer.lock", "rf/composer/composer.json"]
+    strategy: composer
+  - paths: ["rf/bundler/Gemfile.lock"]
+    strategy: bundler
+  - paths: ["rf/md/notes.md"]
+    strategy: markdown

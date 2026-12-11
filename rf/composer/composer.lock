@@ -1,0 +1,33 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state"
+    ],
+    "content-hash": "3770f666f1eafa709de54a1def8cc5cd",
+    "packages": [
+        {
+            "name": "zqa/a",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://api.github.com/repos/zqa/a.gitball/86f7e437faa5a7fce15d1ddcb9eaeaea377667b8",
+                "reference": "e7d3be78a22d885a88920db486851fc32675be97"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/zqa/a/zipball/86f7e437faa5a7fce15d1ddcb9eaeaea377667b8",
+                "reference": "e7d3be78a22d885a88920db486851fc32675be97",
+                "shasum": ""
+            },
+            "type": "library"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}

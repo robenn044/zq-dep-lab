@@ -1,0 +1,6 @@
+{
+    "name": "zq/zq",
+    "require": {
+        "zqa/a": "^1.0"
+    }
+}
