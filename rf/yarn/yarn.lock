@@ -6,3 +6,8 @@ a-pkg@^1.0.0:
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/a-pkg/-/a-pkg-1.0.0.tgz#19b3a7e354558f979311cc2fe7ee42ce2efa5b75"
   integrity sha512-cNrQe4M1FAgBnjOpY65gzvgx07mAZDV2uXRPNAcWahSKPyOjTidb/bKn984j8VDzZrfOtToLUNK0JsFI4CjvMg==
+
+zq-pkg@^1.0.0:
+  version "1.0.0"
+  resolved "https://yarn.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/zq-pkg/-/zq-pkg-1.0.0.tgz#cac0bf90afc12baae38b40403700c2bd2f711d2d"
+  integrity sha512-x3vJYqpJyOH5pBDMThW/mkU+64pZ9XI4t6ePg/bI3pdB5foIEVnYu4CA3In2n+IIzVlmLOEIUWL0/gsGKnYpjg==

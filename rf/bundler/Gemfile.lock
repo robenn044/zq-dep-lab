@@ -1,4 +1,9 @@
 GEM
+  remote: https://gem.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/
+  specs:
+    zq-gem (1.0.0)
+
+GEM
   remote: https://rubygems.org/
   specs:
     a-gem (1.0.0)
@@ -8,6 +13,7 @@ PLATFORMS
 
 DEPENDENCIES
   a-gem
+  zq-gem!
 
 BUNDLED WITH
    2.5.0

