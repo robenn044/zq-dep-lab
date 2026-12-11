@@ -1,8 +1,0 @@
-{
-  "name": "zq",
-  "version": "1.0.0",
-  "dependencies": {
-    "a-pkg": "^1.0.0",
-    "b-pkg": "^1.0.0"
-  }
-}

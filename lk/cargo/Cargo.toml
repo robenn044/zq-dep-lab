@@ -1,8 +1,0 @@
-[package]
-name = "zq"
-version = "0.1.0"
-edition = "2021"
-
-[dependencies]
-a-crate = "1.0.0"
-b-crate = "1.0.0"

@@ -8,28 +8,3 @@ pull_request_rules:
     actions:
       comment:
         message: "dep rule matched"
-conflict_resolvers:
-  - paths:
-      - "lk/npm/package-lock.json"
-    strategy: npm
-  - paths:
-      - "lk/npm/package.json"
-    strategy: json
-  - paths:
-      - "lk/cargo/Cargo.lock"
-      - "lk/cargo/Cargo.toml"
-    strategy: cargo
-  - paths:
-      - "lk/go/go.mod"
-      - "lk/go/go.sum"
-    strategy: gomod
-  - paths:
-      - "lk/tf/.terraform.lock.hcl"
-    strategy: terraform
-  - paths:
-      - "lk/uv/uv.lock"
-      - "lk/uv/pyproject.toml"
-    strategy: uv
-  - paths:
-      - "lk/nix/flake.lock"
-    strategy: nix
