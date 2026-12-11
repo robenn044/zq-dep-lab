@@ -2,7 +2,7 @@
     "_readme": [
         "This file locks the dependencies of your project to a known state"
     ],
-    "content-hash": "3770f666f1eafa709de54a1def8cc5cd",
+    "content-hash": "b234966df49b31b30934d24e448da7cf",
     "packages": [
         {
             "name": "zqa/a",
@@ -16,6 +16,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/zqa/a/zipball/86f7e437faa5a7fce15d1ddcb9eaeaea377667b8",
                 "reference": "e7d3be78a22d885a88920db486851fc32675be97",
+                "shasum": ""
+            },
+            "type": "library"
+        },
+        {
+            "name": "zqb/b",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://api.github.com/repos/zqb/b.gitball/e9d71f5ee7c92d6dc9e92ffdad17b8bd49418f98",
+                "reference": "1dcb6ef1913e511a159eb88c312a97f47d1aff96"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/zqb/b/zipball/e9d71f5ee7c92d6dc9e92ffdad17b8bd49418f98",
+                "reference": "1dcb6ef1913e511a159eb88c312a97f47d1aff96",
                 "shasum": ""
             },
             "type": "library"

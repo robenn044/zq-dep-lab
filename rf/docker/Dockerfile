@@ -1,2 +1,2 @@
-FROM alpine:3.19
-RUN echo a
+FROM alpine:3.20
+RUN echo b

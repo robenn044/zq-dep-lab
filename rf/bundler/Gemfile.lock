@@ -2,12 +2,14 @@ GEM
   remote: https://rubygems.org/
   specs:
     a-gem (1.0.0)
+    b-gem (1.0.0)
 
 PLATFORMS
   ruby
 
 DEPENDENCIES
   a-gem
+  b-gem
 
 BUNDLED WITH
    2.5.0
